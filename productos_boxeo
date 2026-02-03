@@ -1,0 +1,9 @@
+CREATE TABLE productos_boxeo (
+ id INT AUTO_INCREMENT PRIMARY KEY,
+ nombre VARCHAR(100),
+ categoria VARCHAR(50),
+ precio DECIMAL(6,2),
+ stock INT,
+ nivel VARCHAR(20),
+ descripcion TEXT
+);

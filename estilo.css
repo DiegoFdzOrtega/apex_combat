@@ -1,0 +1,197 @@
+/* --- RESET --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0a0a0a;
+    color: #fff;
+    font-family: 'Inter', 'Arial', sans-serif;
+}
+
+/* --- NAVEGACIÓN (PRO) --- */
+.nav {
+    background: #000;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #e70000;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo { 
+    font-size: 26px; 
+    font-weight: 900; 
+    text-transform: uppercase; 
+    letter-spacing: 2px; 
+}
+.logo span { color: #e70000; }
+
+.menu { display: flex; gap: 40px; }
+
+.menu a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    position: relative;
+    transition: 0.3s;
+}
+
+.menu a::after {
+    content: '';
+    width: 0;
+    height: 2px;
+    background: #e70000;
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    transition: 0.3s;
+}
+.menu a:hover::after { width: 100%; }
+
+/* --- HERO BANNER (CENTRADO TOTAL: TEXTO Y BOTÓN) --- */
+.hero {
+    height: 90vh; /* Altura imponente */
+    display: flex;
+    flex-direction: column; /* Apila los elementos verticalmente */
+    align-items: center;    /* CENTRA HORIZONTALMENTE */
+    justify-content: center; /* CENTRA VERTICALMENTE */
+    text-align: center;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.8)), 
+                url('img/banner.avif') no-repeat center top/cover;
+}
+
+.hero-texto h1 {
+    font-size: clamp(50px, 12vw, 100px);
+    font-weight: 900;
+    text-transform: uppercase;
+    line-height: 0.9;
+    margin: 0;
+}
+
+.hero-texto h1 span { 
+    color: #e70000; 
+    display: block; 
+}
+
+/* BOTÓN ENTRAR AL IMPERIO (CENTRADO Y SEPARADO) */
+.btn-hero {
+    display: inline-block;
+    margin-top: 60px; /* Separación para que no toque el texto */
+    background: transparent;
+    color: #fff;
+    padding: 18px 50px;
+    font-size: 16px;
+    font-weight: 900;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: 3px solid #e70000;
+    letter-spacing: 3px;
+    transition: all 0.4s ease;
+}
+
+.btn-hero:hover {
+    background: #e70000;
+    color: #fff;
+    box-shadow: 0 0 25px rgba(231, 0, 0, 0.6); /* Brillo al pasar el ratón */
+    transform: translateY(-3px);
+}
+
+/* --- CATÁLOGO (ESTÉTICA PRO) --- */
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    padding: 80px 5%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.producto {
+    background: linear-gradient(145deg, #151515, #0d0d0d);
+    width: 320px;
+    padding: 40px 30px;
+    border: 1px solid #222;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centrado interno */
+    transition: all 0.3s ease;
+}
+
+.producto:hover {
+    border-color: #e70000;
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(231, 0, 0, 0.15);
+}
+
+.producto img {
+    width: 100%;
+    max-height: 200px;
+    object-fit: contain;
+    margin-bottom: 25px;
+    filter: drop-shadow(0 5px 10px rgba(0,0,0,0.5));
+}
+
+.nombre {
+    font-size: 18px;
+    font-weight: 800;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.precio {
+    font-size: 26px;
+    color: #e70000;
+    font-weight: 900;
+    margin-bottom: 30px;
+}
+
+/* BOTÓN DE PRODUCTO (GUANTES, SACO...) */
+.btn-ver {
+    background: #e70000;
+    color: #fff;
+    width: 100%;
+    max-width: 220px;
+    padding: 15px 0;
+    text-decoration: none;
+    font-weight: 900;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+    border: 2px solid #e70000;
+}
+
+.btn-ver:hover {
+    background: transparent;
+    color: #fff;
+    border-color: #fff;
+}
+
+/* --- DETALLES DEL PRODUCTO (NO TOCAR) --- */
+.container-detalle {
+    display: flex;
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 40px;
+    gap: 50px;
+    align-items: center;
+}
+
+.col-img { flex: 1; display: flex; justify-content: center; }
+.col-img img { max-width: 400px; width: 100%; height: auto; }
+.col-info { flex: 1; }
+.col-info h2 { font-size: 40px; text-transform: uppercase; margin-bottom: 15px; }
+.precio-detalle { font-size: 32px; color: #e70000; font-weight: 900; margin-bottom: 20px; display: block; }
+.descripcion { font-size: 16px; color: #bbb; margin-bottom: 30px; line-height: 1.6; }
+.btn-comprar { background: #e70000; color: #fff; padding: 15px 40px; text-decoration: none; font-weight: 900; text-transform: uppercase; display: inline-block; }
